@@ -1,0 +1,15 @@
+Django>=4.2,<5.0
+django-background-tasks>=1.2.8
+django-crispy-forms>=1.14.0,<2.0
+gunicorn
+whitenoise
+psycopg2-binary
+dnspython
+requests
+lxml
+beautifulsoup4
+jsbeautifier
+feedparser
+PySocks
+tldextract
+python-dateutil
